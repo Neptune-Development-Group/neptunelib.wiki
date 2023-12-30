@@ -1,9 +1,10 @@
 In a similar way to adding Item settings to a block you can do this
 
 ``` Java
-    public static final Block TEST_BLOCK = new TestBlock(NeptuneBlockSettings.create().ticksRandomly().nonOpaque().noCollision()
-            .addItemSettings(new NeptuneItemSettings().group(() -> TestMod.TestGroup))
-            .addBlockEntity(TestBlockEntityTypes.TestBlockEntityType);
+    public class AITBlockEntityTypes implements NeptuneBlockEntityInit {
+
+    public static BlockEntityType<TestBlockEntity> TEST_BLOCK_ENTITY_TYPE= FabricBlockEntityTypeBuilder.create(TestBlockEntity::new, AITBlocks.EXTERIOR_BLOCK).build();
+}
 ```
 
 You are not required to add an identifier it'll use the same ID as the block above if you do not provide one for it.
