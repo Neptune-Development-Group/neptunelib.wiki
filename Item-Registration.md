@@ -1,0 +1,17 @@
+To easily register new items without going through the default registration handler do this
+
+``` Java
+package com.neptunedevelopmentteam.neptunelib.test;
+
+import com.neptunedevelopmentteam.neptunelib.core.init_handlers.NeptuneItemInit;
+import net.minecraft.item.Item;
+
+public class ItemInit implements NeptuneItemInit {
+    public static final Item testItem = new Item(new Item.Settings());
+}
+``` Java
+InitHandler.register(ItemInit.class, "neptunelib");
+```
+
+And then in your main class in your initialization function add this line
+ 
