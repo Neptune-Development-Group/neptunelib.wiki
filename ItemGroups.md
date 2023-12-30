@@ -24,5 +24,5 @@ public class Neptunelib implements ModInitializer {
 ```
 and then wherever you setup your items you must do this
 ``` Java
-public static final Item TEST_ITEM = new Item(new NeptuneItemSettings().group(Neptunelib.NEPTUNELIB_ITEM_GROUP));
+public static final Item TEST_ITEM = new Item(new NeptuneItemSettings().group(() -> Neptunelib.NEPTUNELIB_ITEM_GROUP));
 ```
