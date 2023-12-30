@@ -3,11 +3,13 @@ To easily register new items without going through the default registration hand
 ``` Java
 package com.neptunedevelopmentteam.neptunelib.test;
 
+import com.neptunedevelopmentteam.neptunelib.Neptunelib;
 import com.neptunedevelopmentteam.neptunelib.core.init_handlers.NeptuneItemInit;
+import com.neptunedevelopmentteam.neptunelib.core.itemsettings.NeptuneItemSettings;
 import net.minecraft.item.Item;
 
 public class ItemInit implements NeptuneItemInit {
-    public static final Item testItem = new Item(new Item.Settings());
+    public static final Item testItem = new Item(new NeptuneItemSettings().group(Neptunelib.NEPTUNELIB_ITEM_GROUP));
 }
 ```
 
