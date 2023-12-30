@@ -18,4 +18,4 @@ And then in your main class in your initialization function add this line, repla
 NeptuneInitHandler.register(ItemInit.class, "neptunelib");
 ```
 
- 
+ You can add the `@CustomName(value = "custom_name")` annotation do add a custom id for the item
