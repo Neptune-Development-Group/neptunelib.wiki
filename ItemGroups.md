@@ -24,5 +24,5 @@ public class Neptunelib implements ModInitializer {
 ```
 and then wherever you setup your items you must do this
 ``` Java
-public static final Item TARDIS_ITEM = new TardisItemBuilder(new NeptuneItemSettings().group(AITMod.AIT_ITEM_GROUP).maxCount(1));
+public static final Item TEST_ITEM = new Item(new NeptuneItemSettings().group(Neptunelib.NEPTUNELIB_ITEM_GROUP));
 ```
