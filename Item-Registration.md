@@ -9,6 +9,7 @@ import net.minecraft.item.Item;
 public class ItemInit implements NeptuneItemInit {
     public static final Item testItem = new Item(new Item.Settings());
 }
+```
 ``` Java
 InitHandler.register(ItemInit.class, "neptunelib");
 ```
