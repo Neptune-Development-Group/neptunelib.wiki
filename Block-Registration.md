@@ -22,3 +22,5 @@ You still have to add this to your main class on it's init function
 ``` Java
 NeptuneInitHandler.register(BlockInit.class, "neptunelib");
 ```
+
+You can add the `@CustomName(value = "custom_name")` annotation do add a custom id for the item
