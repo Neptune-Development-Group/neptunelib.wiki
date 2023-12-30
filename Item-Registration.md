@@ -10,9 +10,10 @@ public class ItemInit implements NeptuneItemInit {
     public static final Item testItem = new Item(new Item.Settings());
 }
 ```
+
+And then in your main class in your initialization function add this line
 ``` Java
 InitHandler.register(ItemInit.class, "neptunelib");
 ```
 
-And then in your main class in your initialization function add this line
  
