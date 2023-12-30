@@ -9,7 +9,7 @@ import com.neptunedevelopmentteam.neptunelib.core.itemsettings.NeptuneItemSettin
 import net.minecraft.item.Item;
 
 public class ItemInit implements NeptuneItemInit {
-    public static final Item testItem = new Item(new NeptuneItemSettings().group(Neptunelib.NEPTUNELIB_ITEM_GROUP));
+    public static final Item TEST_ITEM = new Item(new NeptuneItemSettings().group(Neptunelib.NEPTUNELIB_ITEM_GROUP));
 }
 ```
 
