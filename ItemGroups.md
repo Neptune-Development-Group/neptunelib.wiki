@@ -2,7 +2,7 @@ To use NeptuneLib item groups you must first create an instance of the `NeptuneI
 ``` Java
 package com.neptunedevelopmentteam.neptunelib;
 
-import com.neptunedevelopmentteam.neptunelib.core.init_handlers.InitHandler;
+import com.neptunedevelopmentteam.neptunelib.core.init_handlers.NeptuneInitHandler;
 import com.neptunedevelopmentteam.neptunelib.core.itemgroup.NeptuneItemGroup;
 import com.neptunedevelopmentteam.neptunelib.test.ItemInit;
 import net.fabricmc.api.ModInitializer;
@@ -15,7 +15,7 @@ public class Neptunelib implements ModInitializer {
     @Override
     public void onInitialize() {
         System.out.println("Hello World from NeptuneLib!");
-        InitHandler.register(ItemInit.class, "neptunelib");
+        NeptuneInitHandler.register(ItemInit.class, "neptunelib");
         // Make sure blocks and items are registered BEFORE the Item Group is initialized
         NEPTUNELIB_ITEM_GROUP.initialize();
     }
