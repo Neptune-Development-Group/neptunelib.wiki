@@ -20,5 +20,5 @@ If you do not include the `.addItemSettings()` then it won't include an item for
 
 You still have to add this to your main class on it's init function
 ``` Java
-InitHandler.register(BlockInit.class, "neptunelib");
+NeptuneInitHandler.register(BlockInit.class, "neptunelib");
 ```
