@@ -15,7 +15,7 @@ public class ItemInit implements NeptuneItemInit {
 
 And then in your main class in your initialization function add this line, replace neptunelib with your mod's ID
 ``` Java
-InitHandler.register(ItemInit.class, "neptunelib");
+NeptuneInitHandler.register(ItemInit.class, "neptunelib");
 ```
 
  
