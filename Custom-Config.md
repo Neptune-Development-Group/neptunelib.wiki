@@ -7,7 +7,8 @@ To create a sub category you can either create a new file or put it in the same 
 But create a new class and implement NeptuneSubConfig and then follow the example below to add it to your config
 
 You can use the `CustomName` annotation to add a custom name for your yaml value
-and you can use the `ConfigComment` annotation to add a custom comment for your yaml value
+
+And you can use the `ConfigComment` annotation to add a custom comment for your yaml value
 ```java
 public class CustomConfig extends NeptuneConfig {
 
