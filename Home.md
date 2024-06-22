@@ -1,1 +1,1 @@
-[Example Link](%wiki%/test)
+[Example Link](https://github.com/Neptune-Development-Group/neptunelib/wiki/test)
